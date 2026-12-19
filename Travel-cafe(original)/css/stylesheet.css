@@ -1,0 +1,958 @@
+@charset "utf-8";
+
+
+/* 全体の共通スタイル（ベース） */
+
+
+
+.container {
+    max-width: 880px;
+    margin: 0 auto 0 auto;
+
+}
+
+body {
+
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica Neue', Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+    color: #333;
+    background-color: #faf8f5;
+    line-height: 1.7;
+
+
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    vertical-align: bottom;
+    border-radius: 6px;
+    /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); */
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #3500d3;
+    opacity: 0.8;
+}
+
+
+
+
+
+
+/* リンクのホバーの色を統一する */
+
+a:hover {
+    color: #3500d3;
+    opacity: 0.8;
+}
+
+
+
+/* ヘッダー部分の装飾　タイトルとナビ */
+
+header {
+    background-color: #24a4ff;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 1px solid #eae6e1;
+}
+
+header h1 {
+    margin: 0 0 20px 0;
+    font-size: 30px;
+    letter-spacing: 0.12em;
+    color: #fff;
+}
+
+
+/* 1. h1の中にあるリンク（aタグ）の初期状態を設定 */
+header h1 a {
+    text-decoration: none;
+    /* 下線を消す */
+    color: #ffffff;
+    /* 文字色を白に固定 */
+    transition: color 0.3s ease;
+    /* ホバー時に0.3秒かけてふわっと色を変える */
+}
+
+/* 2. マウスを乗せた（ホバーした）ときの設定 */
+header h1 a:hover {
+    text-decoration: none;
+    /* ホバー時も下線を出さない */
+    color: #d4f1f9;
+    /* お気に入りの明るい水色に変わる */
+}
+
+
+
+
+
+
+/* ナビゲーションメニューの並びと装飾 */
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 14px;
+    transition: color 0.3s;
+    /* 文字色が変化するまで３秒 */
+
+}
+
+nav a:hover {
+    color: #3500d3;
+}
+
+/* パンくずリストbreadcrumbの装飾 */
+
+#breadcrumb {
+
+    margin: 25px auto 10px auto;
+    padding: 0 20px;
+}
+
+#breadcrumb ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    gap: 8px;
+    font-size: 13px;
+}
+
+/* リストとリストの間に「>」を自動で挟む設定 */
+
+#breadcrumb li:not(:last-child)::after {
+    content: ">";
+    margin-left: 8px;
+    color: #babcbe;
+}
+
+#breadcrumb a {
+    text-decoration: none;
+    color: #888888;
+}
+
+#breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* メインコンテンツ 左側の記事記載用*/
+
+main {
+    max-width: 880px;
+    margin: 25px auto 70px auto;
+}
+
+main h2 {
+    font-size: 24px;
+    color: #2c3e50;
+    border-left: 5px solid #229cf4;
+    padding-left: 12px;
+    margin-bottom: 20px;
+}
+
+/* 見出しの余白を統一 */
+h2 {
+    margin: 30px 0 20px;
+}
+
+h3 {
+    margin: 25px 0 15px;
+}
+
+
+.back-to-top {
+    text-align: right;
+    padding-bottom: 10px;
+}
+
+
+/* メインの横のサイドバーの横並び */
+
+.content-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+main {
+    flex: 1;
+    /* max-width: 100%;
+     */
+}
+
+
+/* プロフィールボックス */
+
+.profile-box {
+    background-color: #f7fbff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+/* プロフィール画像 */
+
+.profile-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+/* 見出し */
+.profile-box h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #229cf4;
+}
+
+.profile-box p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* サイドバーのカテゴリー */
+
+
+.category-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 8px;
+    margin-bottom: 30px;
+    border: 1px solid #e5e5e5;
+}
+
+.category-box h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #229cf4;
+    border-bottom: 2px solid #229cf4;
+    padding-left: 10px;
+}
+
+.category-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.category-box li {
+    margin-bottom: 10px;
+}
+
+.category-box a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.category-box a:hover {
+    text-decoration: underline;
+    color: #3500d3;
+    opacity: 0.8;
+}
+
+
+/* サイドバー（右側バナー） */
+
+.sidebar {
+    width: 250px;
+}
+
+/* バナーの余白 */
+.banner {
+    margin-bottom: 20px;
+}
+
+/* バナー画像 */
+.banner img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+
+/* サイドバー（右側バナー）はここまで */
+
+
+
+
+/* フッターエリアの設定 */
+
+footer {
+    background-color: #229cf4;
+    color: #fff;
+    text-align: center;
+    padding: 40px 0px;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    position: relative;
+}
+
+footer .container {
+    position: relative;
+}
+
+.footer-logo {
+    position: absolute;
+    left: 0px;
+    bottom: 25px;
+}
+
+.footer-logo img {
+    width: 120px;
+    height: auto
+}
+
+/* フッターエリアの設定はここまで */
+
+
+
+/* ホームのページの設定はここから */
+
+/* ホームトップに入れるメインビジュアル */
+
+#home .main-visual {
+    margin-top: 20px;
+    width: 100%;
+    margin-bottom: 0%;
+}
+
+#home .main-visual img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0, 0.05);
+}
+
+/* 写真を２カラム並べて設置する */
+
+/* ギャラリー全体の設定 */
+
+#home .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3px;
+    margin: 0;
+}
+
+/* 各アイテムごと */
+#home .gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    display: block;
+}
+
+/* キャプション */
+
+#home .gallery-item figcaption {
+    margin-top: 10px;
+    text-align: left;
+}
+
+/* バッチ タグ */
+#home .gallery-badge {
+    display: inline-block;
+    background: #e3f2fd;
+    color: #1565c0;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+
+}
+
+/* コメント */
+#home .gallery-comment {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-top: 4px;
+}
+
+/* ホームの設定はここまで */
+
+
+
+
+/* （修正版）real-travel.html 旅するreal旅のページここから */
+
+
+/* 1枚目の写真をflexで横並びにする */
+
+.content-flex {
+    display: flex;
+    align-items: flex-start;
+    /* 上ぞろえにする */
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* 2枚目の画像を横並び左へ配置 */
+
+.content-flex-reverse {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.text-area {
+    flex: 1;
+}
+
+/* 画像と文章の頭ぞろえ */
+.text-area p:first-child {
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.content-img {
+    width: 300px;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+/* 訪れた国ランキングベスト５の表の部分 */
+
+.travel-note {
+    background: #fdfcf7;
+    border: 1px solid #dcdcdc;
+    border-radius: 8px;
+    padding: 30px;
+    font-family: "Yu Mincho", serif;
+    background-image: repeating-linear-gradient(to bottom,
+            transparent 0px,
+            transparent 24px,
+            #dbe9ff 25px);
+    position: relative;
+}
+
+.travel-note::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 20px;
+    bottom: 20px;
+    width: 8px;
+    background: radial-gradient(circle, #ccc 40%, transparent 41%) repeat-y;
+    background-size: 8px 40px;
+}
+
+.travel-note h2 {
+    color: #003366;
+    font-size: 1.8em;
+    border-bottom: 2px solid #6699cc;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.looseleaf-list {
+    list-style-type: decimal;
+    color: #003366;
+    line-height: 1.8;
+    padding-left: 40px;
+}
+
+.looseleaf-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.looseleaf-list img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 15px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+    transform: rotate(-2deg);
+}
+
+.looseleaf-list span {
+    font-size: 1.1em;
+}
+
+
+.line-blue {
+    background: linear-gradient(transparent 60%, rgba(135, 206, 235, 0.5) 60%);
+}
+
+
+/* （修正版）real-travel.html 旅するreal旅のページここまで */
+
+
+/* 旅する物語（修正版）story-travel.htmlのページここから */
+
+#story-travel .main-visual img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0, 0.05);
+}
+
+
+
+/* 1枚目の写真の設定飛行機の中 */
+
+.travel-img {
+    float: right;
+    width: 280px;
+    height: auto;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ２枚目の写真の設定（地球儀） */
+
+.travel-closing-section {
+    clear: both;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 50px auto;
+}
+
+.globe-image img {
+    width: 280px;
+    height: auto;
+    /* border-radius: 12px; */
+}
+
+
+/* おすすめ映画ランキングベスト５の欄 */
+
+/* リスト全体のスタイル（箇条書きのドットを消す） */
+.movie-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    /* 縦に並べる場合 */
+    gap: 20px;
+    /* 作品ごとの隙間 */
+}
+
+/* 各作品の囲み枠（カード風のデザイン） */
+.movie-item {
+    display: flex;
+    /* 画像と文章を横並びにする */
+    align-items: center;
+    /* 上下中央揃え */
+    border: 1px solid #e0e0e0;
+    /* 薄いグレーの囲み線 */
+    border-radius: 8px;
+    /* 角を少し丸くする */
+    padding: 15px;
+    /* 枠の内側の余白 */
+    background-color: #fff;
+    /* 背景色（白） */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    /* ほんのり影をつけて立体感 */
+    transition: transform 0.3s, box-shadow 0.3s;
+    /* マウスホバー時のアニメーション用 */
+}
+
+/* マウスを乗せたときに少し浮き上がる演 */
+.movie-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* 画像ブロックの設定 */
+.movie-img {
+    flex: 0 0 250px;
+    /* 画像の横幅を120pxに固定 */
+    margin-right: 20px;
+    /* 画像と右側の文章の間の余白 */
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    overflow: hidden;
+}
+
+.movie-img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+/* テキストブロックの設定 */
+.movie-info {
+    flex: 1;
+    /* 残りの横幅をいっぱいに使う */
+}
+
+.movie-title {
+    margin: 0 0 10px 0;
+    /* タイトルの下の余白 */
+    font-size: 18px;
+    color: #333;
+}
+
+.movie-text {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    /* 行間を広げて読みやすく */
+}
+
+
+/* 旅するカフェおすすめカフェ６選を３カラムで２段のフレックスボックスにするここから */
+
+/* ==========================================
+   旅するカフェおすすめ6選（Flexboxレイアウト）
+   ========================================== */
+
+/* 全体を囲むコンテナ */
+.cafe-container {
+    display: flex;
+    flex-wrap: wrap;
+    /* 横幅がいっぱいになったら2段目に折り返す */
+    justify-content: space-between;
+    /* カード同士を左右均等に配置 */
+    gap: 30px 20px;
+    /* 縦の隙間30px、横の隙間20px */
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+/* カフェカード1つあたりの設定（PCの時は3カラム） */
+.cafe-card {
+    flex: 0 0 calc(33.333% - 14px);
+    /* 横幅をきっちり3等分にする計算（隙間を考慮） */
+    box-sizing: border-box;
+    background-color: #ffffff;
+    /* カードの背景（お好みで変えてください） */
+    padding: 15px;
+    border-radius: 8px;
+    /* 角を少し丸くして柔らかい印象に */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    /* ほんのり影をつけて立体感に */
+}
+
+/* 写真の表示設定 */
+.cafe-img-wrapper {
+    width: 100%;
+    height: 180px;
+    /* 写真の高さを統一する */
+    overflow: hidden;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+.cafe-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* 写真が縦横に歪まないように綺麗に切り抜く */
+}
+
+/* カフェの名前（見出し） */
+.cafe-card h3 {
+    font-size: 1.1rem;
+    color: #333333;
+    margin: 0 0 10px 0;
+    border-bottom: 1px dashed #cccccc;
+    /* 下部に可愛い点線 */
+    padding-bottom: 5px;
+}
+
+/* コメント文章 */
+.cafe-card p {
+    font-size: 0.9rem;
+    color: #666666;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+
+
+
+/* 旅するカフェおすすめカフェ６選を３カラムで２段のフレックスボックスにするここまで */
+
+
+
+/* 旅するストーリー物語のページはここから */
+
+#cinema-book .main-visual img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0, 0.05);
+}
+
+/* 1枚目の挿絵写真の本を読む */
+
+
+.book-img {
+    float: right;
+    width: 280px;
+    height: auto;
+    margin-left: 30px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ２枚目のシネマと本の世界に入り込む画像 */
+
+.story-layout-box {
+    clear: both;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 50px auto;
+
+}
+
+
+
+
+
+
+
+/* スマホ用レスポンジブの設定ここから入力 */
+
+@media screen and (max-width: 768px) {
+
+    /* コンテナの横幅調整 */
+    .container {
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    /* ヘッダー */
+    header {
+        padding: 20px 10px;
+
+    }
+
+    header h1 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    /* ナビを縦並びにする */
+    nav ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    /* メインとサイドバーを縦並びに */
+    .content-wrapper {
+        display: block;
+    }
+
+    main {
+        margin: 20px 0 40px 0;
+    }
+
+    /* サイドバーを全幅にする */
+    .sidebar {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    /* プロフィール画像を中央に */
+
+    .profile-image {
+        width: 120px;
+        height: 120px;
+        margin: 0 auto 0 auto;
+    }
+
+    /* バナーを横幅100％にする */
+    .banner img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* パンくずの余白を調整する */
+    #breadcrumb {
+        padding: 0 10px;
+    }
+
+    #breadcrumb ul {
+        font-size: 12px;
+    }
+
+    footer {
+        padding: 30px 0;
+    }
+
+    footer p {
+        font-size: 11px;
+    }
+
+    .footer-logo {
+        position: static;
+        margin-bottom: 10px;
+        text-align: center;
+        max-width: 880px;
+    }
+
+
+    /* 旅するリアルのページの画像 */
+
+    .content-flex,
+    .content-flex-reverse {
+        flex-direction: column;
+    }
+
+    .content-img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .travel-note {
+        padding: 20px;
+        border-radius: 6px;
+    }
+
+    .travel-note h2 {
+        font-size: 1.4em;
+        text-align: center;
+    }
+
+    .looseleaf-list {
+        padding-left: 20px;
+    }
+
+    .looseleaf-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 25px;
+    }
+
+    .looseleaf-list img {
+        width: 100%;
+        height: auto;
+        margin: 10px 0;
+        transform: none;
+        /* 傾きを解除して見やすく */
+    }
+
+    .looseleaf-list span {
+        font-size: 1em;
+        line-height: 1.6;
+    }
+
+    .travel-note::before {
+        display: none;
+        /* 穴部分を非表示にしてスッキリ */
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    /* 旅するカフェ */
+
+    .cafe-card {
+        flex: 0 0 100%;
+        /* 横幅いっぱいに広げて縦並びにする */
+    }
+
+    .cafe-img-wrapper {
+        height: 200px;
+        /* スマホ画面に合わせて写真の高さを少し調整 */
+    }
+
+
+    /* ストーリートラベルのおすすめ映画と本5選 ここから*/
+
+
+
+    .movie-item {
+        flex-direction: column;
+        /* 横並びから縦並びに変更 */
+        align-items: flex-start;
+        /* 左寄せにする */
+        padding: 10px;
+        /* 余白を少し狭くして画面に収まりやすくする */
+    }
+
+    .movie-img {
+        flex: 0 0 auto;
+        /* 横幅固定を解除 */
+        width: 100%;
+        /* 横幅をいっぱいに広げる */
+        margin-right: 0;
+        /* 右側の余白を消す */
+        margin-bottom: 15px;
+        /* 下（テキストとの間）に余白を作る */
+    }
+
+    .movie-title {
+        font-size: 16px;
+        /* タイトルの文字サイズをスマホ用に少し小さく */
+    }
+
+
+    /* ストーリートラベルのおすすめ映画と本5選 ここまで*/
+
+
+
+
+
+
+
+
+
+}
